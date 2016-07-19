@@ -50,10 +50,12 @@ I used Ubuntu 15.04 32-bit desktop for voice compiling.
 
 1. Prepare system
 
+```
     sudo mkdir /voice
     sudo chown <username> /voice
     sudo apt-get install mc libc6-dev-i386 libx11-dev libncurses5-dev git
 sox tcl-snack g++
+```
 
 2. Compile HTS
 
@@ -66,6 +68,7 @@ http://htk.eng.cam.ac.uk/prot-docs/hdecode.shtml to /voice/sources/
 * Download http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz from
 http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
 
+```
     cd /voice/sources/
     tar xf HTK-3.4.1.tar.gz
     tar xf HDecode-3.4.1.tar.gz
@@ -76,6 +79,7 @@ http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
     ./configure --prefix=/voice/soft/hts
     make all hdecode
     make install install-hdecode
+```
 
 Result: files /voice/soft/hts/bin/H*
 
