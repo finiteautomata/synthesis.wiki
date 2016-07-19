@@ -2,13 +2,9 @@
 
 ## Things to set up environment
 
-[mary-users] New voice creation
 
-Aleś Bułojčyk alex73mail at gmail.com 
-Sun Nov 8 14:15:44 CET 2015
-Previous message: [mary-users] New voice creation
-Next message: [mary-users] New voice creation
-Messages sorted by: [ date ] [ thread ] [ subject ] [ author ]
+(by Aleś Bułojčyk) alex73mail at gmail.com 
+
 Hi Clifton.
 
 Yes, existing voice creation software is not user friendly at all. Below is
