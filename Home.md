@@ -5,7 +5,6 @@
 
 (by Aleś Bułojčyk) alex73mail at gmail.com 
 
-Hi Clifton.
 
 Yes, existing voice creation software is not user friendly at all. Below is
 my notes about creating voice, step-by-step with exact commands. I hope it
