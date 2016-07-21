@@ -104,14 +104,15 @@ Result: ~/voice/soft/hts_engine/bin/hts_engine
 
 * Download
 http://festvox.org/packed/festival/2.4/speech_tools-2.4-release.tar.gz from
-http://festvox.org/festival/ to /voice/sources/
+to ~/voice/sources/
 
-    cd /voice/sources/
-    tar xf speech_tools-2.4-release.tar.gz
-    ./configure
-    make
-    make test
-
+```
+cd $HOME/voice/sources/
+tar xf speech_tools-2.4-release.tar.gz
+./configure
+make
+make test
+```
 Result: latest command should show “Test OK”
 
 ### 5. Install Festvox
