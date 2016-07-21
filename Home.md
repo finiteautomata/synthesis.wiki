@@ -70,16 +70,17 @@ http://htk.eng.cam.ac.uk/prot-docs/hdecode.shtml to /voice/sources/
 http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
 
 ```
-    cd /voice/sources/
-    tar xf HTK-3.4.1.tar.gz
-    tar xf HDecode-3.4.1.tar.gz
-    mkdir hts
-    tar xf HTS-2.2_for_HTK-3.4.1.tar.bz2 -C hts
-    cd htk
-    patch -p1 -d . < ../hts/HTS-2.2_for_HTK-3.4.1.patch
-    ./configure --prefix=/voice/soft/hts
-    make all hdecode
-    make install install-hdecode
+cd $HOME/voice/sources/
+tar xf HTK-3.4.1.tar.gz
+tar xf HDecode-3.4.1.tar.gz
+mkdir hts
+tar xf HTS-2.2_for_HTK-3.4.1.tar.bz2 -C hts
+cd htk
+patch -p1 -d . < ../hts/HTS-2.2_for_HTK-3.4.1.patch
+./configure --prefix=$HOME/voice/soft/hts
+make all hdecode
+make install install-hdecode
+
 ```
 
 Result: files /voice/soft/hts/bin/H*
