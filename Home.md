@@ -90,15 +90,16 @@ Result: files /voice/soft/hts/bin/H*
 http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz/download
 from
 http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/
-to /voice/sources/
+to ~/voice/sources/
 
-    cd /voice/sources/
+```
+    cd ~/voice/sources/
     tar xf hts_engine_API-1.05.tar.gz
     cd hts_engine_API-1.05
     ./configure --prefix=/voice/soft/hts_engine
     make
     make install
-
+```
 Result: /voice/soft/hts_engine/bin/hts_engine
 
 ### 4. Install speech tools
