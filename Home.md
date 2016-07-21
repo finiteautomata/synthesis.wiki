@@ -50,8 +50,8 @@ I used Ubuntu 15.04 32-bit desktop for voice compiling.
 1. Prepare system
 
 ```
-sudo mkdir /voice
-sudo chown <username> /voice
+cd ~
+mkdir /voice
 sudo apt-get install mc libc6-dev-i386 libx11-dev libncurses5-dev git
 sox tcl-snack g++
 # This is to avoid issues compiling HTK
