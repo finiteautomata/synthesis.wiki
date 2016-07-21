@@ -94,12 +94,12 @@ http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API
 to ~/voice/sources/
 
 ```
-    cd ~/voice/sources/
-    tar xf hts_engine_API-1.05.tar.gz
-    cd hts_engine_API-1.05
-    ./configure --prefix=/voice/soft/hts_engine
-    make
-    make install
+cd ~/voice/sources/
+tar xf hts_engine_API-1.05.tar.gz
+cd hts_engine_API-1.05
+./configure --prefix=$HOME/voice/soft/hts_engine
+make
+make install
 ```
 Result: /voice/soft/hts_engine/bin/hts_engine
 
