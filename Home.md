@@ -16,8 +16,8 @@ step.
 
 WBR, Alex.
 
-Voice creation
-==============
+# Voice creation
+
 
 This is my notes about HTS voice creation.
 It's not so simple process, because it requires many software, and most
@@ -25,8 +25,8 @@ software should be compiled from sources.
 Voice creation depends on voice recognition. That's why we need to use
 voice recognition software too.
 
-Useful links
-------------
+## Useful links
+
 
 Some demos, that can show possible quality of voice synthesis:
   http://www.cstr.ed.ac.uk/projects/festival/onlinedemo.html
@@ -42,12 +42,12 @@ Docs from MaryTTS:
 
 https://github.com/marytts/marytts/wiki/VoiceImportToolsTutorial#step-by-step-procedure
 
-Software
---------
+## Installing the software
+
 
 I used Ubuntu 15.04 32-bit desktop for voice compiling.
 
-1. Prepare system
+### 1. Prepare system
 
 ```
 cd ~
@@ -58,7 +58,7 @@ sox tcl-snack g++
 sudo apt-get install libx11-dev:i386 libx11-dev 
 ```
 
-2. Compile HTS
+### 2. Compile HTS
 
 * Download
 http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 from
