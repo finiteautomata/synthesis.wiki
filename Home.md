@@ -108,7 +108,9 @@ to ~/voice/sources/
 
 ```
 cd $HOME/voice/sources/
+wget http://festvox.org/packed/festival/2.4/speech_tools-2.4-release.tar.gz
 tar xf speech_tools-2.4-release.tar.gz
+cd speech_tools
 ./configure
 make
 make test
@@ -117,14 +119,16 @@ Result: latest command should show “Test OK”
 
 ### 5. Install Festvox
 
-* Download http://festvox.org/festvox-2.7/festvox-2.7.0-release.tar.gz from
+* Download  from
 http://festvox.org/download.html
 
-    cd /voice/sources/
-    tar xf festvox-2.7.0-release.tar.gz
-    cd festvox/
-    ./configure
-    make
+```
+cd ~/voice/sources
+wget http://festvox.org/festvox-2.7/festvox-2.7.0-release.tar.gz
+tar xf festvox-2.7.0-release.tar.gz
+cd festvox/
+./configure && make
+```
 
 
 ### 6. Install Festival
