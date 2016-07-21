@@ -84,7 +84,7 @@ http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
 
 Result: files /voice/soft/hts/bin/H*
 
-3. Compile hts_engine 1.05
+### 3. Compile hts_engine 1.05
 
 * Download
 http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz/download
@@ -101,7 +101,7 @@ to /voice/sources/
 
 Result: /voice/soft/hts_engine/bin/hts_engine
 
-4. Install speech tools
+### 4. Install speech tools
 
 * Download
 http://festvox.org/packed/festival/2.4/speech_tools-2.4-release.tar.gz from
@@ -115,7 +115,7 @@ http://festvox.org/festival/ to /voice/sources/
 
 Result: latest command should show “Test OK”
 
-5. Install Festvox
+### 5. Install Festvox
 
 * Download http://festvox.org/festvox-2.7/festvox-2.7.0-release.tar.gz from
 http://festvox.org/download.html
@@ -127,7 +127,7 @@ http://festvox.org/download.html
     make
 
 
-6. Install Festival
+### 6. Install Festival
 * Download
 http://festvox.org/packed/festival/2.4/festival-2.4-release.tar.gz from
 http://festvox.org/festival/ to /voice/sources/
@@ -138,7 +138,7 @@ http://festvox.org/festival/ to /voice/sources/
     ./configure
     make
 
-7. Install SPTK
+### 7. Install SPTK
 * Download http://downloads.sourceforge.net/sp-tk/SPTK-3.4.1.tar.gz
 
     cd /voice/sources/
@@ -150,7 +150,7 @@ http://festvox.org/festival/ to /voice/sources/
 
 Result: files /voice/soft/SPTK/bin/*
 
-8. Install Praat
+### 8. Install Praat
 * Download http://www.fon.hum.uva.nl/praat/praat5417_linux64.tar.gz from
 http://www.fon.hum.uva.nl/praat/download_linux.html to /voice/sources/
 
@@ -158,7 +158,7 @@ http://www.fon.hum.uva.nl/praat/download_linux.html to /voice/sources/
     mkdir /voice/soft/praat
     tar xf praat5417_linux64.tar.gz -C /voice/soft/praat/
 
-9. Install JDK to /voice/soft/java
+### 9. Install JDK to /voice/soft/java
 
     cd /voice/soft
     tar xf /voice/sources/jdk-8u60-linux-x64.tar.gz
@@ -166,7 +166,7 @@ http://www.fon.hum.uva.nl/praat/download_linux.html to /voice/sources/
 
 Note: you may have other JDK version.
 
-10. Install maven
+### 10. Install maven
 
 * Download
 http://ftp.byfly.by/pub/apache.org/maven/maven-3/3.3.3/binaries/apache-maven-3.3.3-bin.tar.gz
@@ -176,7 +176,7 @@ from https://maven.apache.org/download.cgi to /voice/sources/
     tar xf /voice/sources/apache-maven-3.3.3-bin.tar.gz
     mv apache-maven-3.3.3 maven
 
-11. MaryTTS
+### 11. MaryTTS
 
     cd /voice/sources/
     git clone https://github.com/marytts/marytts.git (I used
