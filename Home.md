@@ -119,9 +119,6 @@ Result: latest command should show “Test OK”
 
 ### 5. Install Festvox
 
-* Download  from
-http://festvox.org/download.html
-
 ```
 cd ~/voice/sources
 wget http://festvox.org/festvox-2.7/festvox-2.7.0-release.tar.gz
@@ -132,26 +129,27 @@ cd festvox/
 
 
 ### 6. Install Festival
-* Download
-http://festvox.org/packed/festival/2.4/festival-2.4-release.tar.gz from
-http://festvox.org/festival/ to /voice/sources/
 
-    cd /voice/sources/
-    tar xf festival-2.4-release.tar.gz
-    cd festival/
-    ./configure
-    make
+```
+cd $HOME/voice/sources/
+
+wget http://festvox.org/packed/festival/2.4/festival-2.4-release.tar.gz
+tar xf festival-2.4-release.tar.gz
+cd festival/
+./configure
+make
+```
 
 ### 7. Install SPTK
-* Download http://downloads.sourceforge.net/sp-tk/SPTK-3.4.1.tar.gz
-
-    cd /voice/sources/
-    tar xf SPTK-3.4.1.tar.gz
-    cd SPTK-3.4.1/
-    ./configure --prefix=/voice/soft/SPTK
-    make
-    make install
-
+```
+cd $HOME/voice/sources/
+wget http://downloads.sourceforge.net/sp-tk/SPTK-3.4.1.tar.gz
+tar xf SPTK-3.4.1.tar.gz
+cd SPTK-3.4.1/
+./configure --prefix=$HOME/voice/soft/SPTK
+make
+make install
+```
 Result: files /voice/soft/SPTK/bin/*
 
 ### 8. Install Praat
