@@ -88,10 +88,7 @@ Result: files /voice/soft/hts/bin/H*
 ### 3. Compile hts_engine 1.05
 
 * Download
-http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz/download
-from
-http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/
-to ~/voice/sources/
+http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz/download to ~/voice/sources/
 
 ```
 cd ~/voice/sources/
@@ -101,7 +98,7 @@ cd hts_engine_API-1.05
 make
 make install
 ```
-Result: /voice/soft/hts_engine/bin/hts_engine
+Result: ~/voice/soft/hts_engine/bin/hts_engine
 
 ### 4. Install speech tools
 
