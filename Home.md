@@ -156,39 +156,32 @@ Result: files /voice/soft/SPTK/bin/*
 * Download http://www.fon.hum.uva.nl/praat/praat5417_linux64.tar.gz from
 http://www.fon.hum.uva.nl/praat/download_linux.html to /voice/sources/
 
+```
     cd /voice/sources/
     mkdir /voice/soft/praat
     tar xf praat5417_linux64.tar.gz -C /voice/soft/praat/
+```
 
 ### 9. Install JDK to /voice/soft/java
 
-    cd /voice/soft
-    tar xf /voice/sources/jdk-8u60-linux-x64.tar.gz
-    mv jdk1.8.0_60/ java/
 
 Note: you may have other JDK version.
 
 ### 10. Install maven
 
-* Download
-http://ftp.byfly.by/pub/apache.org/maven/maven-3/3.3.3/binaries/apache-maven-3.3.3-bin.tar.gz
-from https://maven.apache.org/download.cgi to /voice/sources/
-
-    cd /voice/soft/
-    tar xf /voice/sources/apache-maven-3.3.3-bin.tar.gz
-    mv apache-maven-3.3.3 maven
-
 ### 11. MaryTTS
 
-    cd /voice/sources/
-    git clone https://github.com/marytts/marytts.git (I used
-65ee75ee8473e0d65853b0f8ccac1582ea0cb783 snapshot)
-    cd marytts/lib/external/ehmm
-    make
-    cd ..
+```
+cd $HOME/voice/sources/
+git clone https://github.com/marytts/marytts.git 
+git checkout 65ee75ee8473e0d65853b0f8ccac1582ea0cb783
+cd marytts/lib/external/ehmm
+make
+cd ..
 
 PATH=$PATH:/voice/soft/hts/bin:/voice/soft/hts_engine/bin:/voice/soft/SPTK/bin:/voice/sources/marytts/lib/external/ehmm/bin
 ./check_install_external_programs.sh -check
+```
 
 Result: externalBinaries.config. Check should display all OK.
 
