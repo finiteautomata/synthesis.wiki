@@ -51,7 +51,7 @@ I used Ubuntu 15.04 32-bit desktop for voice compiling.
 
 ```
 cd ~
-mkdir /voice
+mkdir $HOME/voice
 sudo apt-get install mc libc6-dev-i386 libx11-dev libncurses5-dev git
 sox tcl-snack g++
 # This is to avoid issues compiling HTK
@@ -61,16 +61,26 @@ sudo apt-get install libx11-dev:i386 libx11-dev
 ### 2. Compile HTS
 
 * Download
-http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 from
+ from
 http://hts.sp.nitech.ac.jp/?Download to /voice/sources/
 * Download
-http://htk.eng.cam.ac.uk/ftp/software/hdecode/HDecode-3.4.1.tar.gz from
+ from
 http://htk.eng.cam.ac.uk/prot-docs/hdecode.shtml to /voice/sources/
-* Download http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz from
+* Download  from
 http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
 
 ```
-cd $HOME/voice/sources/
+
+HTUSER=<yourhtkuser>
+HTPASS=<yourhtpass>
+
+cd $HOME/voice/
+mkdir sources
+cd sources
+
+wget http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 --auth-no-challenge --user=$HTUSER --password=$HTPASS
+wget http://htk.eng.cam.ac.uk/ftp/software/hdecode/HDecode-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
+wget http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
 tar xf HTK-3.4.1.tar.gz
 tar xf HDecode-3.4.1.tar.gz
 mkdir hts
@@ -80,7 +90,6 @@ patch -p1 -d . < ../hts/HTS-2.2_for_HTK-3.4.1.patch
 ./configure --prefix=$HOME/voice/soft/hts
 make all hdecode
 make install install-hdecode
-
 ```
 
 Result: files /voice/soft/hts/bin/H*
