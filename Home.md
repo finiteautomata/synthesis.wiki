@@ -96,11 +96,9 @@ Result: files /voice/soft/hts/bin/H*
 
 ### 3. Compile hts_engine 1.05
 
-* Download
-http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz/download to ~/voice/sources/
-
 ```
 cd ~/voice/sources/
+wget http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz
 tar xf hts_engine_API-1.05.tar.gz
 cd hts_engine_API-1.05
 ./configure --prefix=$HOME/voice/soft/hts_engine
@@ -111,9 +109,6 @@ Result: ~/voice/soft/hts_engine/bin/hts_engine
 
 ### 4. Install speech tools
 
-* Download
-http://festvox.org/packed/festival/2.4/speech_tools-2.4-release.tar.gz from
-to ~/voice/sources/
 
 ```
 cd $HOME/voice/sources/
