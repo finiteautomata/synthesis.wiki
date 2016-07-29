@@ -77,17 +77,21 @@ HTPASS=<yourhtpass>
 cd $HOME/voice/
 mkdir sources
 cd sources
+mkdir hts
 
 wget http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 --auth-no-challenge --user=$HTUSER --password=$HTPASS
 wget http://htk.eng.cam.ac.uk/ftp/software/hdecode/HDecode-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
 wget http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
+
 tar xf HTK-3.4.1.tar.gz
 tar xf HDecode-3.4.1.tar.gz
-mkdir hts
 tar xf HTS-2.2_for_HTK-3.4.1.tar.bz2 -C hts
+
 cd htk
-patch -p1 -d . < ../hts/HTS-2.2_for_HTK-3.4.1.patch
+
+patch -f -p1 -d . < ../hts/HTS-2.2_for_HTK-3.4.1.patch
 ./configure --prefix=$HOME/voice/soft/hts
+
 make all hdecode
 make install install-hdecode
 ```
