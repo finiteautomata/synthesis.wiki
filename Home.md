@@ -183,7 +183,9 @@ cd marytts/lib/external/ehmm
 make
 cd ..
 
-PATH=$PATH:/voice/soft/hts/bin:/voice/soft/hts_engine/bin:/voice/soft/SPTK/bin:/voice/sources/marytts/lib/external/ehmm/bin
+# If you are *not* in Ubuntu, check where you should put this instead of .bashrc
+echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bin:$HOME/voice/soft/SPTK/bin:$HOME/voice/sources/marytts/lib/external/ehmm/bin"' >> ~/.bashrc
+
 ./check_install_external_programs.sh -check
 ```
 
