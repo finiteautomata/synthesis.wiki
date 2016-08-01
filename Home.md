@@ -232,6 +232,7 @@ cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
 
 5. Set parameters (I tried russian voice elena compilation):
 
+```
     db.marybase: /voice/sources/marytts
     db.estDir: /voice/sources/speech_tools/
     db.samplingrate: as in source files
@@ -246,6 +247,7 @@ cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
 http://www.dfki.de/pipermail/mary-users/2012-April/001189.html)
     HMMVoiceCompiler.mavenBin    /voice/soft/maven/bin/mvn
     EHMMLabeler.ehmmDir    /voice/sources/marytts/lib/external/ehmm
+```
 
 6. Close UI, then start voiceimport.sh as in previous step. Check if
 console contains "Reading external binaries config file
