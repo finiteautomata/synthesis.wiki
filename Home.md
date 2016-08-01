@@ -105,8 +105,11 @@ Result: files /voice/soft/hts/bin/H*
 ### 3. Compile hts_engine 1.05
 
 ```
+# wget http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz
+
 cd ~/voice/sources/
-wget http://sourceforge.net/projects/hts-engine/files/hts_engine%20API/hts_engine_API-1.05/hts_engine_API-1.05.tar.gz
+wget https://github.com/finiteautomata/synthesis/raw/master/downloads/hts_engine_API-1.05.tar.gz
+
 tar xf hts_engine_API-1.05.tar.gz
 cd hts_engine_API-1.05
 ./configure --prefix=$HOME/voice/soft/hts_engine
