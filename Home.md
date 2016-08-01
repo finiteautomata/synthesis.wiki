@@ -70,18 +70,22 @@ http://htk.eng.cam.ac.uk/prot-docs/hdecode.shtml to /voice/sources/
 http://htk.eng.cam.ac.uk/download.shtml to /voice/sources/
 
 ```
-
-HTUSER=<yourhtkuser>
-HTPASS=<yourhtpass>
+# I moved this to a github repository, so it is easier to download
+# HTUSER=<yourhtkuser>
+# HTPASS=<yourhtpass>
+# wget http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 --auth-no-challenge --user=$HTUSER --password=$HTPASS
+# wget http://htk.eng.cam.ac.uk/ftp/software/hdecode/HDecode-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
+# wget http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
 
 cd $HOME/voice/
 mkdir sources
 cd sources
 mkdir hts
 
-wget http://hts.sp.nitech.ac.jp/archives/2.2/HTS-2.2_for_HTK-3.4.1.tar.bz2 --auth-no-challenge --user=$HTUSER --password=$HTPASS
-wget http://htk.eng.cam.ac.uk/ftp/software/hdecode/HDecode-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
-wget http://htk.eng.cam.ac.uk/ftp/software/HTK-3.4.1.tar.gz --auth-no-challenge --user=$HTUSER --password=$HTPASS
+
+wget https://github.com/finiteautomata/synthesis/raw/master/downloads/HTS-2.2_for_HTK-3.4.1.tar.bz2
+wget https://github.com/finiteautomata/synthesis/raw/master/downloads/HDecode-3.4.1.tar.gz
+wget https://github.com/finiteautomata/synthesis/raw/master/downloads/HTK-3.4.1.tar.gz
 
 tar xf HTK-3.4.1.tar.gz
 tar xf HDecode-3.4.1.tar.gz
