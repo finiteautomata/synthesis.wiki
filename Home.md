@@ -211,13 +211,15 @@ Result:
 Voice compiling: prepare
 ------------------------
 
-1. Put audio files into /voice/data/wav, text into /voice/data/txt.done.data
+1. Put audio files into `$HOME/voice/data/wav`, text into `$HOME/voice/data/txt.done.data`
 
 2. Run MaryTTS server in the separate window:
 
-    cd /voice/sources/marytts/target/marytts-5.2-SNAPSHOT/bin
+I'm not sure why he added that path
+```
+    cd $HOME/voice/sources/marytts/target/marytts-5.2-SNAPSHOT/bin
     PATH=/voice/soft/java/bin:$PATH ./marytts-server
-
+```
 3. Run voice conversion:
 
     cd /voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
