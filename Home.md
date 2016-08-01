@@ -222,12 +222,13 @@ I'm not sure why he added that path
 ```
 3. Run voice conversion:
 
-    cd /voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
+```
+cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
 
-PATH=$PATH:/voice/soft/java/bin/:/voice/soft/praat:/voice/sources/speech_tools/main/:/voice/soft/hts/bin:/voice/soft/hts_engine/bin:/voice/soft/SPTK/bin:/voice/sources/marytts/lib/external/ehmm/bin
+# PATH=$PATH::/voice/soft/praat:/voice/sources/speech_tools/main/:/voice/soft/hts/bin:/voice/soft/hts_engine/bin:/voice/soft/SPTK/bin:/voice/sources/marytts/lib/external/ehmm/bin
 ./voiceimport.sh
-
-4. Choose directory /voice/data
+```
+4. Choose directory $HOME/voice/data
 
 5. Set parameters (I tried russian voice elena compilation):
 
