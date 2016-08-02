@@ -202,9 +202,11 @@ echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bi
 
 Result: externalBinaries.config. Check should display all OK.
 
-    cd /voice/sources/marytts
-    JAVA_HOME=/voice/soft/java /voice/soft/maven/bin/mvn install
-
+```
+    cd $HOME/voice/sources/marytts
+    #JAVA_HOME=/voice/soft/java 
+    mvn install
+```
 Result:
 /voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin/voiceimport.sh
 
@@ -217,8 +219,9 @@ Voice compiling: prepare
 
 I'm not sure why he added that path
 ```
-    cd $HOME/voice/sources/marytts/target/marytts-5.2-SNAPSHOT/bin
-    PATH=/voice/soft/java/bin:$PATH ./marytts-server
+cd $HOME/voice/sources/marytts/target/marytts-5.2-SNAPSHOT/bin
+#PATH=/voice/soft/java/bin:$PATH 
+./marytts-server
 ```
 3. Run voice conversion:
 
