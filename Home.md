@@ -168,13 +168,17 @@ make install
 Result: files /voice/soft/SPTK/bin/*
 
 ### 8. Install Praat
-* Download http://www.fon.hum.uva.nl/praat/praat5417_linux64.tar.gz from
-http://www.fon.hum.uva.nl/praat/download_linux.html to /voice/sources/
+
+Be careful. Praat 6 is not compatible with the current version of Mary TTS. Download 
 
 ```
-    cd /voice/sources/
-    mkdir /voice/soft/praat
-    tar xf praat5417_linux64.tar.gz -C /voice/soft/praat/
+mkdir $HOME/voice/soft/praat
+cd $HOME/voice/soft/praat
+
+wget https://github.com/praat/praat/releases/download/v5.4.22/praat5422_linux64.tar.gz
+
+tar xf praat5422_linux64.tar.gz
+rm praat5422_linux64.tar.gz
 ```
 
 ### 9. Install JDK to /voice/soft/java
@@ -195,7 +199,7 @@ make
 cd ..
 
 # If you are *not* in Ubuntu, check where you should put this instead of .bashrc
-echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bin:$HOME/voice/soft/SPTK/bin:$HOME/voice/sources/marytts/lib/external/ehmm/bin"' >> ~/.bashrc
+echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bin:$HOME/voice/soft/SPTK/bin:$HOME/voice/sources/marytts/lib/external/ehmm/bin:$HOME/voice/soft/praat"' >> ~/.bashrc
 
 ./check_install_external_programs.sh -check
 ```
