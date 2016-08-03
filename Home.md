@@ -321,10 +321,3 @@ go to /voice/data/mary/voice-my_voice-hsmm, then edit pom.xml from 5.1.2 to
 
 Once the voice is compiled, follow the instructions in
 Publishing-a-MARY-TTS-Voice to install the voice
--------------- next part --------------
-An HTML attachment was scrubbed...
-URL: http://www.dfki.de/pipermail/mary-users/attachments/20151108/c0b58cb6/attachment.htm 
-Previous message: [mary-users] New voice creation
-Next message: [mary-users] New voice creation
-Messages sorted by: [ date ] [ thread ] [ subject ] [ author ]
-More information about the Mary-users mailing list
