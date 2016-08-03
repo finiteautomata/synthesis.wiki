@@ -6,7 +6,7 @@
 (by Aleś Bułojčyk) alex73mail at gmail.com 
 
 
-Yes, existing voice creation software is not user friendly at all. Below is
+Existing voice creation software is not user friendly at all. Below is
 my notes about creating voice, step-by-step with exact commands. I hope it
 will help somebody for create new voice.
 
@@ -240,8 +240,8 @@ cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
 5. Set parameters (I tried russian voice elena compilation):
 
 ```
-    db.marybase: /voice/sources/marytts
-    db.estDir: /voice/sources/speech_tools/
+    db.marybase: ~/voice/sources/marytts
+    db.estDir: ~/voice/sources/speech_tools/
     db.samplingrate: as in source files
     db.locale: ru
     HMMVoiceConfigure.dataSet      =  rusian_set_name
@@ -252,8 +252,7 @@ cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
     HMMVoiceConfigure.sampfreq = 44100
     HMMVoiceConfigure.frameLen, frameShift (see
 http://www.dfki.de/pipermail/mary-users/2012-April/001189.html)
-    HMMVoiceCompiler.mavenBin    /voice/soft/maven/bin/mvn
-    EHMMLabeler.ehmmDir    /voice/sources/marytts/lib/external/ehmm
+    EHMMLabeler.ehmmDir    ~/voice/sources/marytts/lib/external/ehmm
 ```
 
 6. Close UI, then start voiceimport.sh as in previous step. Check if
@@ -269,6 +268,7 @@ console contains "Reading external binaries config file
 
 Voice compiling: autolabeling
 -----------------------------
+If at any time you run into an error, check console for further information
 
 10. Run "AllophonesExtractor". Result: voice/prompt_allophones/*.xml
 
