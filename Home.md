@@ -52,10 +52,7 @@ I used Ubuntu 15.04 32-bit desktop for voice compiling.
 ```
 cd ~
 mkdir $HOME/voice
-sudo apt-get install mc libc6-dev-i386 libx11-dev libncurses5-dev git
-sox tcl-snack g++
-# This is to avoid issues compiling HTK
-sudo apt-get install libx11-dev:i386 libx11-dev 
+sudo apt-get install mc libc6-dev-i386 libx11-dev libncurses5-dev git libx11-dev:i386 libx11-dev tcl-snack-dev sox g++
 ```
 
 ### 2. Compile HTS
