@@ -320,10 +320,12 @@ go to /voice/data/mary/voice-my_voice-hsmm, then edit pom.xml from 5.1.2 to
 Once the voice is compiled, follow the instructions in
 [Publishing a Mary TTS voice](https://github.com/marytts/marytts/wiki/Publishing-a-MARY-TTS-Voice) to install the voice
 
-By the ways, the instructions didn't work as expected. Some things I changed:
+By the ways, the instructions didn't work as expected. Some things I had to change:
 
-- 
+- Add a name inside the `voice` tag
+- Change `language` in the `depends` tag from `en` to `en-US`
 
+The application failed silently to find the downloaded voice if these things not changed.
 
 
 ```xml
