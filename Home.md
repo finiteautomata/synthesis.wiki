@@ -316,5 +316,44 @@ go to /voice/data/mary/voice-my_voice-hsmm, then edit pom.xml from 5.1.2 to
 /voice/soft/maven/bin/mvn install"
 
 
+# Publishing the voice
 Once the voice is compiled, follow the instructions in
 [Publishing a Mary TTS voice](https://github.com/marytts/marytts/wiki/Publishing-a-MARY-TTS-Voice) to install the voice
+
+By the ways, the instructions didn't work as expected. Some things I changed:
+
+- 
+
+
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><marytts-install xmlns="http://mary.dfki.de/installer">
+  <voice gender="female" locale="en-US" name="" type="marytts.htsengine.HMMVoice" version="5.2-SNAPSHOT">
+    <description>A female English general voice</description>
+    <license href="http://mary.dfki.de/download/by-nd-3.0.html"/>
+    <package filename="voice-my_voice-hsmm-5.2-SNAPSHOT.zip" md5sum="4d11f9da5dbba83d54ddaf246a6af40b" size="1151571">
+      <location folder="true" href="http://mary.dfki.de/download/5.2-SNAPSHOT/"/>
+    </package>
+    <files>lib/voice-my_voice-hsmm-5.2-SNAPSHOT.jar</files>
+    <depends language="en" version="5.2-SNAPSHOT"/>
+  </voice>
+</marytts-install>
+```
+
+moved to something like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?><marytts-install xmlns="http://mary.dfki.de/installer">
+  <voice gender="female" locale="en-US" name="Voz de Ejemplo" type="HMMVoice" version="5.2-SNAPSHOT">
+    <description>Mi voz de ejemplo</description>
+    <license href="http://mary.dfki.de/download/by-nd-3.0.html"/>
+    <package filename="voice-my_voice-hsmm-5.2-SNAPSHOT.zip" md5sum="4d11f9da5dbba83d54ddaf246a6af40b" size="1151571">
+      <location folder="true" href="http://mary.dfki.de/download/5.2-SNAPSHOT/"/>
+    </package>
+    <files>lib/voice-my_voice-hsmm-5.2-SNAPSHOT.jar</files>
+    <depends language="en-US" version="5.2-SNAPSHOT"/>
+  </voice>
+</marytts-install>
+```
+
+
