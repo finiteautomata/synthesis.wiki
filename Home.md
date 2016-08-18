@@ -211,8 +211,10 @@ Result: externalBinaries.config. Check should display all OK.
 Result:
 /voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin/voiceimport.sh
 
-Voice compiling: prepare
-------------------------
+# Voice compiling
+
+
+If you don't have voices yet, you can use (this example data set)[http://www.speech.cs.cmu.edu/cmu_arctic/packed/cmu_us_slt_arctic-0.95-release.tar.bz2]
 
 1. Put audio files into `$HOME/voice/data/wav`, text into `$HOME/voice/data/txt.done.data`
 
