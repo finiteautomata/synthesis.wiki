@@ -214,7 +214,7 @@ Result:
 # Voice compiling
 
 
-If you don't have voices yet, you can use (this example data set)[http://www.speech.cs.cmu.edu/cmu_arctic/packed/cmu_us_slt_arctic-0.95-release.tar.bz2]
+If you don't have voices yet, you can use this [example data set](http://www.speech.cs.cmu.edu/cmu_arctic/packed/cmu_us_slt_arctic-0.95-release.tar.bz2).
 
 1. Put audio files into `$HOME/voice/data/wav`, text into `$HOME/voice/data/txt.done.data`
 
