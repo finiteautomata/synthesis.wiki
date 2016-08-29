@@ -157,6 +157,8 @@ unzip marytts-builder-5.1.2.zip
 
 mv marytts-5.1.2 marytts
 mv marytts-builder-5.1.2 marytts-builder
+
+rm *.zip
 ```
 
 Add paths to .bashrc
