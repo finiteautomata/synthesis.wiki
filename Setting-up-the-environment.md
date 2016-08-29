@@ -143,6 +143,33 @@ Note: you may have other JDK version.
 
 ### 11. MaryTTS
 
+# Bajando MaryTTS ya compilado
+```
+cd $HOME/voice/soft
+mkdir marytts
+# Download both MaryTTS Runtime and Builder
+
+wget https://github.com/marytts/marytts/releases/download/v5.1.2/marytts-5.1.2.zip
+wget https://github.com/marytts/marytts/releases/download/v5.1.2/marytts-builder-5.1.2.zip
+
+unzip marytts-5.1.2.zip
+unzip marytts-builder-5.1.2.zip
+
+mv marytts-5.1.2 marytts
+mv marytts-builder-5.1.2 marytts-builder
+```
+
+Add paths to .bashrc
+```
+# If you are *not* in Ubuntu, check where you should put this instead of .bashrc
+echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bin:$HOME/voice/soft/SPTK/bin:$HOME/voice/sources/marytts/lib/external/ehmm/bin:$HOME/voice/soft/praat"' >> ~/.bashrc
+
+./check_install_external_programs.sh -check
+```
+
+
+
+# Alternativa: clonando el repo
 ```
 cd $HOME/voice/sources/
 git clone https://github.com/marytts/marytts.git 
