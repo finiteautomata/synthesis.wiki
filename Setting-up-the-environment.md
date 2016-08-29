@@ -143,7 +143,7 @@ Note: you may have other JDK version.
 
 ### 11. MaryTTS
 
-# Bajando MaryTTS ya compilado
+### Bajando MaryTTS ya compilado
 ```
 cd $HOME/voice/soft
 # Download both MaryTTS Runtime and Builder
@@ -165,7 +165,7 @@ echo 'export PATH="$PATH:$HOME/voice/soft/hts/bin:$HOME/voice/soft/hts_engine/bi
 
 
 
-# Alternativa: clonando el repo
+### Alternativa: clonando el repo
 ```
 cd $HOME/voice/sources/
 git clone https://github.com/marytts/marytts.git 
