@@ -24,7 +24,7 @@ cd $HOME/voice/sources/marytts/target/marytts-builder-5.2-SNAPSHOT/bin;
 5. Set parameters (I tried russian voice elena compilation):
 
 ```
-    db.marybase: ~/voice/sources/marytts
+    db.marybase: ~/voice/soft/marytts
     db.estDir: ~/voice/sources/speech_tools/
     db.samplingrate: as in source files
     db.locale: ru
