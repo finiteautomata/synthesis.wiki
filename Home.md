@@ -40,9 +40,6 @@ http://www.voxforge.org/home/dev/acousticmodels/linux/create/htkjulius/tutorial
 Docs from MaryTTS:
   https://github.com/marytts/marytts/wiki/HMMVoiceCreation
 
-https://github.com/marytts/marytts/wiki/VoiceImportToolsTutorial#step-by-step-procedure
-# [Setting up the environment](Setting-up-the-environment)
+## 1. [Setting up the environment](Setting-up-the-environment)
 
-# Voice compiling
-
-## [Voice compiling](voice-compiling)
+## 2. [Voice compiling](Voice-compiling)
