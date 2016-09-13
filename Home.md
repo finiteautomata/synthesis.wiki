@@ -45,7 +45,7 @@ https://github.com/marytts/marytts/wiki/VoiceImportToolsTutorial#step-by-step-pr
 
 # Voice compiling
 
-## [SECyT Voice compiling](Secyt-voice-compiling)
+## [Voice compiling](voice-compiling)
 
 If you don't have voices yet, you can use this [example data set](http://www.speech.cs.cmu.edu/cmu_arctic/packed/cmu_us_slt_arctic-0.95-release.tar.bz2).
 
